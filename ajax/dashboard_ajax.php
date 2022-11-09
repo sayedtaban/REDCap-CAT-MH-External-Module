@@ -242,3 +242,4 @@ foreach($data as $rid => $record) {
 $json->data = $table_data;
 
 exit(json_encode($json));
+
