@@ -130,3 +130,4 @@ if ($_POST['schedulingMethod'] == 'single') {
 
 // send response
 exit(json_encode($json));
+
