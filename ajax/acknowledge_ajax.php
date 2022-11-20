@@ -84,3 +84,4 @@ if ($success) {
 	$json->error = "The CAT-MH module wasn't able to change the acknowledgement status of this sequence. Please contact DataCore@vumc.org with this message.";
 }
 exit(json_encode($json));
+
