@@ -28,3 +28,4 @@ $response->success = true;
 $response->failures = $failures;
 $response->deleted = $deleted;
 exit(json_encode($response));
+
