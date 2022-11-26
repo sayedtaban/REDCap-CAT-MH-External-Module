@@ -65,3 +65,4 @@ switch ($action) {
 		$out = $module->breakLock($json['args']);
 		exit(json_encode($out));
 }
+
