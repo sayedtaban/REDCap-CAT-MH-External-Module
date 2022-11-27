@@ -87,3 +87,4 @@ $delete_url = $module->getUrl('php/delete_interviews.php');
 <?php
 require_once APP_PATH_DOCROOT . 'ProjectGeneral/footer.php';
 ?>
+
