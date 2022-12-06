@@ -213,3 +213,4 @@ $('body').on('click', '#deleteScheduledSequence', function() {
 $('body').on('input', '.reminder_setting', function() {
 	CATMH.submitReminderSettings()
 })
+
