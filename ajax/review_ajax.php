@@ -87,3 +87,4 @@ if ($success) {
 	$json->error = "The CAT-MH module wasn't able to change the acknowledgement status of this sequence.";
 }
 
+
